@@ -6,7 +6,9 @@
 
 * Sometimes we rely on `scalaz.Show/cats.Show` instances on companion objects of your case classes and then do `s"my domain object is ${domainObject.show}"`, but the creation of `show` instances has never been proved practical in larger applications. 
 
-* One simplification we did so far is to have automatic show instances (may be using shapeless), and guessing password-like fields and replacing it with "*****". Hmmm... Not anymore !
+* One simplification we did so far is to have automatic show instances (may be using shapeless), and guessing password-like fields and replacing it with "*****". 
+
+Hmmm... Not anymore !
 
 # Solution
 
