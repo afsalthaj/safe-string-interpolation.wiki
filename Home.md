@@ -2,7 +2,7 @@
 
 * Being able to pass anything on to scala string interpolations might have messed up  your logs, exposed your secrets, and what not! I know you hate it.
 
-* We may also forget stringifying domain objects when using scala string interpolations, but stringifying it manually is a tedious job. Instead we just do `toString` which sometimes can spew out useless string representations. Ex: `INFO: The student logged in: Details("abcd", "efg", "ghi"...)` or `INFO:The db details: DbConnection("username", "hahathislookslikeapassword")`
+* We may also forget stringifying domain objects when using scala string interpolations, but stringifying it manually is a tedious job. Instead we just do `toString` which sometimes can spew out useless string representations. Ex: `INFO: The student logged in: Details("abcd", "efg", "whoknowswhatiswhat"...)` or `INFO:The db details: DbConnection("username", "hahathislookslikeapassword")`
 
 * Sometimes we rely on `scalaz.Show/cats.Show` instances on companion objects of your case classes and then do `s"my domain object is ${domainObject.show}"`, but the creation of `show` instances has never been proved practical in larger applications. 
 
