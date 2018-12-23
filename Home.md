@@ -12,7 +12,7 @@ Hmmm... Not anymore !
 
 # Solution
 
-`safeStr""` is just like `s""`, but it is type safe and allows only strings and case classes (case classes will be converted to jsonlike string by inspecting all field names at compile time), and provides way to hide secrets.
+`safeStr""` is just like `s""`, but it is type safe and _allows only_ **strings** (and doesn't allow you to do toString accidentally) and **case classes** (which will be converted to json-like string by inspecting all field names at compile time), and provides way to **hide secrets**.
 
 ```scala
 
