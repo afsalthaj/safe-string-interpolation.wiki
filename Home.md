@@ -7,7 +7,7 @@
 Bad logs:
 
   ``` 
-   INFO: The student logged in: 4f9a2c08
+   INFO: The student logged in: @4f9a2c08 // object.toString
    INFO: The student logged in: Details(NameParts("john", "stephen"), "efg", "whoknowswhatiswhat"...) 
    INFO: The student logged in: scala.Map(...)
    INFO:The db details: DbConnection("username", "mypassword!!")
