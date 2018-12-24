@@ -163,3 +163,7 @@ scala> safeStr"the db is $conn"
 res1: com.thaj.safe.string.interpolator.SafeString = SafeString(the db is { password: ****, name: posgr })
 
 ```
+
+## For the curious: What is Safe ?
+
+Everything that is stringified by safe-string-interpolation is through `Safe` instance. For example, `Secret` has a `Safe` instance that is always hidden, and if it isn't a secret, the macros materializer in `Safe` companion object will do the job for you. This means, safe instance for case classes will be created automatically by macros regardless of the deep nested structure. The string will be json like !
