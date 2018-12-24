@@ -170,4 +170,4 @@ Everything that is stringified by safe-string-interpolation is through `Safe` in
 
 ----------------------------------------
 
-Our application is robust and resilient in has human-readable logs without compromising security at any stage, and it is said to be maintainable only when it is able to fail a build/compile when someone does a `toString` all over.! Hopefully the solution of safe-string-interpolation solves these problems to a significant extent.
+Our application is not robust and not resilient if doesn’t have human-readable logs and has interfaces that doesn’t allow you to manage password  variables, and it is said to be maintainable only when it is able to fail a build/compile when someone does a `toString` in places where you shouldn’t. Ofcourse, many applications that we see fails at this.! Hopefully the solution of safe-string-interpolation solves these problems to a significant extent.
