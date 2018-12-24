@@ -167,8 +167,8 @@ res1: com.thaj.safe.string.interpolator.SafeString = SafeString(the db is { pass
 
 ## For the curious: What is Safe ?
 
-Everything that is stringified by safe-string-interpolation is through `Safe` instance. For example, `Secret` has a `Safe` instance that is always hidden, and if it isn't a secret, the `macros` machinery written in `Safe` companion object will do the job for you. This means, safe instance for case classes will be created automatically by macros regardless of its deep nested structure. The string will be json like ! The macros in `Safe` indirectly ask you to not use any type class generation / generation programming / or other libraries that does that. This is to make sure compiler is breathing properly.
+Everything that is stringified by safe-string-interpolation is through `Safe` instance. For example, `Secret` has a `Safe` instance that is always hidden, and if it isn't a secret, the `macros` machinery written in `Safe` companion object will do the job for you. This means, safe instance for case classes will be created automatically by macros regardless of its deep nested structure. The string will be json like ! 
 
 ----------------------------------------
 
-Our application is not robust and not resilient if doesn’t have human-readable logs and has interfaces that doesn’t allow you to manage password  variables, and it is said to be maintainable only when it is able to fail a build/compile when someone does a `toString` in places where you shouldn’t. Ofcourse, many applications that we see fails at this.! Hopefully the solution of safe-string-interpolation solves these problems to a significant extent.
+Our application isn’t resilient if it lacks human-readable logs and doesn’t manage secret variables consistently. Moreover, it said to be maintainable only when it is type driven and possess more compile time behaviour, in this context, be able to fail a build/compile when someone does a `toString` in places where you shouldn’t. Hope it helps !
