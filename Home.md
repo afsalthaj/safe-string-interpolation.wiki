@@ -170,4 +170,5 @@ Everything that is stringified by safe-string-interpolation is through `Safe` in
 
 ----------------------------------------
 
-Hopefully this solves all your `logging`, and `toString` and unintended secret exposure problems !!..
+Hopefully this solves all your `logging`, `toString` on weird things, and unintended secret exposure problems !!.
+Remember, your application is robust in its entirety only when it nicely handle things with clear logs or error messages, and that has an important role on the path of being resilient.
