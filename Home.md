@@ -170,4 +170,4 @@ Everything that is stringified by safe-string-interpolation is through `Safe` in
 
 ----------------------------------------
 
-Hopefully this solves all your logging problems !!..
+Hopefully this solves all your `logging`, and `toString` and unintended secret exposure problems !!..
