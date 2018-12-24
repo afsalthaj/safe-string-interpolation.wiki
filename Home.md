@@ -90,6 +90,7 @@ res3: com.thaj.safe.string.interpolator.SafeString = SafeString(This is safer ! 
 
 ```
 
+This works for any level of deep nested structure of case class.
 
 ## Can't Cheat!
 
