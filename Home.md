@@ -165,7 +165,7 @@ res1: com.thaj.safe.string.interpolator.SafeString = SafeString(the db is { pass
 
 ```
 
-## For the curious: What is Safe ?
+## For the curious ones: What is Safe ?
 
 Everything that is stringified by safe-string-interpolation is through `Safe` instance. For example, `Secret` has a `Safe` instance that is always hidden, and if it isn't a secret, the `macros` machinery written in `Safe` companion object will do the job for you. This means, safe instance for case classes will be created automatically by macros regardless of its deep nested structure. The string will be json like ! 
 
